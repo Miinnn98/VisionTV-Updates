@@ -1,8 +1,8 @@
-version: 2.1.6
+version: 2.1.7
 files:
-  - url: VisionTV Setup 2.1.6.exe
-    sha512: MO2psBugI3i/ibbVoAQKHf3tEgUuxpOIqHhjQnlJKxFg7kRp8UPOZ0XiN7Mi2pMI+EBUSz9gVq7rQGfBnn5/aA==
-    size: 100990786
-path: VisionTV Setup 2.1.6.exe
-sha512: MO2psBugI3i/ibbVoAQKHf3tEgUuxpOIqHhjQnlJKxFg7kRp8UPOZ0XiN7Mi2pMI+EBUSz9gVq7rQGfBnn5/aA==
-releaseDate: '2026-12-27T17:04:11.416Z'
+  - url: VisionTV Setup 2.1.7.exe
+    sha512: AePVMk4XoGnfntrgxVady9LYn9JULZ69LhhvYqQ8RgtI0fDZizvixnS871DVNfp6nWT7AsqQ2JiyYqVUuxM/SA==
+    size: 100997295
+path: VisionTV Setup 2.1.7.exe
+sha512: AePVMk4XoGnfntrgxVady9LYn9JULZ69LhhvYqQ8RgtI0fDZizvixnS871DVNfp6nWT7AsqQ2JiyYqVUuxM/SA==
+releaseDate: '2027-01-01T15:37:17.896Z'
